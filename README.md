@@ -267,6 +267,7 @@
 | [0268-missing-number](https://github.com/pratikpandit099-source/DSA/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/pratikpandit099-source/DSA/tree/master/0273-integer-to-english-words) |
 | [0313-super-ugly-number](https://github.com/pratikpandit099-source/DSA/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/pratikpandit099-source/DSA/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/pratikpandit099-source/DSA/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/pratikpandit099-source/DSA/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/pratikpandit099-source/DSA/tree/master/0367-valid-perfect-square) |
@@ -553,4 +554,8 @@
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/pratikpandit099-source/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/pratikpandit099-source/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
