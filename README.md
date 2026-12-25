@@ -277,6 +277,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pratikpandit099-source/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/pratikpandit099-source/DSA/tree/master/0509-fibonacci-number) |
 | [0539-minimum-time-difference](https://github.com/pratikpandit099-source/DSA/tree/master/0539-minimum-time-difference) |
+| [0672-bulb-switcher-ii](https://github.com/pratikpandit099-source/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/pratikpandit099-source/DSA/tree/master/0728-self-dividing-numbers) |
 | [0754-reach-a-number](https://github.com/pratikpandit099-source/DSA/tree/master/0754-reach-a-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/pratikpandit099-source/DSA/tree/master/1248-count-number-of-nice-subarrays) |
@@ -346,6 +347,7 @@
 | [0287-find-the-duplicate-number](https://github.com/pratikpandit099-source/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/pratikpandit099-source/DSA/tree/master/0342-power-of-four) |
 | [0645-set-mismatch](https://github.com/pratikpandit099-source/DSA/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/pratikpandit099-source/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1486-xor-operation-in-an-array](https://github.com/pratikpandit099-source/DSA/tree/master/1486-xor-operation-in-an-array) |
 ## Greedy
 |  |
@@ -558,4 +560,12 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/pratikpandit099-source/DSA/tree/master/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/pratikpandit099-source/DSA/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/pratikpandit099-source/DSA/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
